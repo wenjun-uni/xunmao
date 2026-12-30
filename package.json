@@ -1,0 +1,30 @@
+{
+  "name": "xunmao",
+  "version": "1.0.0",
+  "description": "寻贸 · 适用于 macOS 的本地外贸获客与报价工具",
+  "scripts": {
+    "build": "bash package.sh",
+    "build:ui": "bash build-ui.sh",
+    "test": "bash build-ui.sh && node test.mjs && node v2qa/ui.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@resvg/resvg-js": "^2.6.2",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "d3-geo": "^3.1.2",
+    "esbuild": "^0.28.2",
+    "fflate": "^0.8.4",
+    "lucide-react": "^1.92.0",
+    "playwright": "^1.66.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "read-excel-file": "^9.3.28",
+    "topojson-client": "^3.1.0",
+    "typescript": "^7.0.2",
+    "world-atlas": "^2.0.2"
+  },
+  "private": true
+}
