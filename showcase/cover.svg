@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="242" viewBox="0 0 1200 242" role="img" aria-label="Xunmao">
+<rect width="1200" height="242" rx="12" fill="#08312e"/>
+<defs><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle r="1.2" cx="3" cy="3" fill="#b7ded2" opacity=".25"/></pattern></defs>
+<rect x="654" y="2" width="540" height="234" fill="url(#grid)"/>
+<g font-family="ui-monospace, monospace" font-size="18" letter-spacing="2" fill="#b7ded2">
+<text x="56" y="57">TRADE &amp; OPERATIONS</text>
+<text x="56" y="198" letter-spacing="1" fill="#e0ee8b">MACOS   /   SWIFT   /   REACT</text>
+</g><text x="52" y="141" font-family="Helvetica, Arial, sans-serif" font-size="72" letter-spacing="-2" font-weight="700" fill="#fafcfc">Xunmao</text>
+<g transform="translate(980 121)" fill="none"><path d="M-102 48l102 -44l102 44l-102 44Z" fill="#08312e" stroke="#b7ded2" stroke-width="2"/><path d="M-102 24l102 -44l102 44l-102 44Z" fill="#08312e" stroke="#b7ded2" stroke-width="2"/><path d="M-102 0l102 -44l102 44l-102 44Z" fill="#08312e" stroke="#b7ded2" stroke-width="2"/><path d="M-102 -24l102 -44l102 44l-102 44Z" fill="#08312e" stroke="#b7ded2" stroke-width="2"/><path d="M-102 -48l102 -44l102 44l-102 44Z" fill="#08312e" stroke="#e0ee8b" stroke-width="2"/><path d="M-88 -54L14 -10" stroke="#e0ee8b" stroke-width="1"/><path d="M-74 -60L28 -16" stroke="#e0ee8b" stroke-width="1"/><path d="M-60 -66L42 -22" stroke="#e0ee8b" stroke-width="1"/><path d="M-46 -72L56 -28" stroke="#e0ee8b" stroke-width="1"/><path d="M-32 -78L70 -34" stroke="#e0ee8b" stroke-width="1"/><path d="M-18 -84L84 -40" stroke="#e0ee8b" stroke-width="1"/></g></svg>

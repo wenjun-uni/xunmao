@@ -1,6 +1,21 @@
 # 寻贸 2.0 · 外贸获客与英文报价
 
+![Xunmao](showcase/cover.svg)
+
+[English](README.en.md) · [架构、开发与路线图](DEVELOPMENT.md) · [自动测试](https://github.com/wenjun-uni/xunmao/actions/workflows/checks.yml) · [操作动图](showcase/demo.gif) · [发布版本](https://github.com/wenjun-uni/xunmao/releases)
+
 一款面向个人外贸工作流的 macOS 应用。可以按市场和产品整理企业线索、记录沟通、起草跟进计划，将询盘整理成英文 PDF 报价单。原生部分使用 Swift、AppKit 和 WebKit，界面使用 React 与 TypeScript。
+
+![Xunmao · 示例画面](showcase/preview.png)
+
+<details>
+<summary>展开查看实际操作</summary>
+
+用虚构询盘和本机测试接口演示报价与利润试算。
+
+![展开查看实际操作](showcase/demo.gif)
+
+</details>
 
 ## 环境与安装
 
@@ -47,3 +62,11 @@ npm test
 ## 数据来源与许可
 
 城市表 `discovery-test/cities.tsv` 由 [GeoNames cities15000](https://www.geonames.org/) 整理，选取坐标与别名、增加部分别名，并按人口排序，依照 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 提供。界面中的地图基于 Natural Earth。在线企业信息来自 Overture Maps 与 Wikidata，具体归属和数据说明可在应用指南中查看。依赖许可列于 [ThirdPartyNotices.txt](ThirdPartyNotices.txt)。
+
+## 相关项目
+
+[CatalogLink](https://github.com/wenjun-uni/cataloglink) · [GoodJob CRM Tools](https://github.com/wenjun-uni/goodjob-crm-tools) · [作品目录](https://github.com/wenjun-uni/wenjun-uni)
+
+## 许可范围
+
+本项目的原创代码采用 [MIT 许可](LICENSE)。上游代码、第三方数据、素材和商标分别遵循原有条款。原先以 ISC 许可发布的部分仍保留原有授权。
